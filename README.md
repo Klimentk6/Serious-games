@@ -35,16 +35,16 @@ Simple keys and references are used for sectors, purposes, developers and platfo
 
 | Game | Sector × Purpose |
 |---|---|
-| America's Army | Defense × Advergames |
-| Full Spectrum Warrior | Defense × Games for Training |
+| Call of Duty 4: Modern Warfare | Defense × Advergames |
+| Arma 3 | Defense × Games for Training |
 | Civilization IV | Education × Games for Education |
 | Assassin's Creed II | Education × Games for Education |
 | Brain Age | Healthcare × Games for Health |
 | Dance Dance Revolution | Healthcare × Games for Health |
-| Foldit | Healthcare × Games for Science and Research |
-| The Movies | Marketing & Communications × Production |
+| EVE Online | Healthcare × Games for Science and Research |
+| Grand Theft Auto V | Marketing & Communications × Production |
 
-Most of them are named in the taxonomy presentation or in B. Bontchev, *Serious Games for and as Cultural Heritage* (2015). The descriptions are short summaries based on public information; check them against official sources before relying on them.
+The games are well-known titles chosen to fit the sector and purpose filters roughly; they are not all classified this way in the sources (the taxonomy presentation and B. Bontchev, *Serious Games for and as Cultural Heritage*, 2015). The descriptions are short summaries based on public information; check them against official sources before relying on them.
 
 ## The web page
 

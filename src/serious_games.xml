@@ -9,10 +9,10 @@
 	<!ENTITY ac2_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/7/77/Assassins_Creed_2_Box_Art.JPG" NDATA jpeg>
 	<!ENTITY brainage_cover     SYSTEM "https://upload.wikimedia.org/wikipedia/en/e/ef/NDS_BrainTrainingForAdults.jpg" NDATA jpeg>
 	<!ENTITY ddr_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/commons/8/8d/DDR_20th_anniversary_model_arcade_cabinet_%280%29.jpg" NDATA jpeg>
-	<!ENTITY americasarmy_cover SYSTEM "https://upload.wikimedia.org/wikipedia/commons/c/c3/AA2GameCover.jpg" NDATA jpeg>
-	<!ENTITY fullspectrum_cover SYSTEM "https://upload.wikimedia.org/wikipedia/en/6/63/FullSpectrumWarriorPC.jpg" NDATA jpeg>
-	<!ENTITY themovies_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/en/d/db/The_Movies_Coverart.jpg" NDATA jpeg>
-	<!ENTITY foldit_cover       SYSTEM "https://upload.wikimedia.org/wikipedia/commons/b/bb/Foldit_screenshot_2.jpg" NDATA jpeg>
+	<!ENTITY cod4_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/5f/Call_of_Duty_4_Modern_Warfare.jpg" NDATA jpeg>
+	<!ENTITY arma3_cover         SYSTEM "https://upload.wikimedia.org/wikipedia/commons/f/fa/ArmA_3_Logo_%28Black%29.png" NDATA png>
+	<!ENTITY gta5_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" NDATA png>
+	<!ENTITY eve_cover           SYSTEM "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/EVE_online_logo.svg/960px-EVE_online_logo.svg.png" NDATA png>
 ]>
 <catalogue xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="serious_games.xsd">
 
@@ -132,34 +132,34 @@
 			<name>Konami</name>
 			<country>Japan</country>
 		</developer>
-		<developer id="us-army" kind="Government">
-			<name>United States Army</name>
+		<developer id="infinity-ward" kind="Commercial">
+			<name>Infinity Ward</name>
 			<country>United States</country>
 		</developer>
-		<developer id="pandemic" kind="Commercial">
-			<name>Pandemic Studios</name>
-			<country>United States</country>
+		<developer id="bohemia" kind="Commercial">
+			<name>Bohemia Interactive</name>
+			<country>Czech Republic</country>
 		</developer>
-		<developer id="lionhead" kind="Commercial">
-			<name>Lionhead Studios</name>
+		<developer id="rockstar" kind="Commercial">
+			<name>Rockstar North</name>
 			<country>United Kingdom</country>
 		</developer>
-		<developer id="uw-gcs" kind="Academic">
-			<name>University of Washington, Center for Game Science</name>
-			<country>United States</country>
+		<developer id="ccp" kind="Commercial">
+			<name>CCP Games</name>
+			<country>Iceland</country>
 		</developer>
 	</developers>
 
 	<platforms>
 		<platform id="windows">Windows</platform>
 		<platform id="macos">macOS</platform>
-		<platform id="linux">Linux</platform>
 		<platform id="arcade">Arcade</platform>
 		<platform id="nintendo-ds">Nintendo DS</platform>
 		<platform id="playstation-2">PlayStation 2</platform>
 		<platform id="playstation-3">PlayStation 3</platform>
-		<platform id="xbox">Xbox</platform>
+		<platform id="playstation-4">PlayStation 4</platform>
 		<platform id="xbox-360">Xbox 360</platform>
+		<platform id="xbox-one">Xbox One</platform>
 	</platforms>
 
 	<games>
@@ -179,7 +179,7 @@
 			<cover source="civ4_cover" alt="Civilization IV box art" credit="Firaxis Games / 2K &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
 				<game title="Assassin's Creed II" year="2009" reason="Another commercial game used to explore history" />
-				<game title="The Movies" year="2005" reason="Another commercial game repurposed for a new use" />
+				<game title="Grand Theft Auto V" year="2013" reason="Another commercial game repurposed for a new use" />
 			</related>
 		</game>
 
@@ -219,7 +219,7 @@
 			<cover source="brainage_cover" alt="Brain Age box art" credit="Nintendo &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
 				<game title="Dance Dance Revolution" year="1998" reason="Another game used for health" />
-				<game title="Foldit" year="2008" reason="Another puzzle game with a serious purpose" />
+				<game title="EVE Online" year="2003" reason="Another game with a science or health side" />
 			</related>
 		</game>
 
@@ -242,81 +242,83 @@
 			</related>
 		</game>
 
-		<game id="americasarmy" sector="Defense" purpose="Advergames" developer="us-army">
-			<title>America's Army</title>
-			<year>2002</year>
-			<summary>A free online shooter made by the US Army to inform the public and attract recruits.</summary>
-			<description>Players complete virtual basic training and then join team-based online missions that stress teamwork and the Army values. The Sawyer and Smith taxonomy lists it as an advergame of the defense sector.</description>
-			<learningGoal>Present army roles, procedures and values, and raise interest in a military career.</learningGoal>
-			<targetAudience>Teenagers and young adults who like team-based shooters.</targetAudience>
-			<playerMode>Multiplayer</playerMode>
-			<access>Free</access>
-			<platforms>
-				<platform ref="windows" />
-			</platforms>
-			<cover source="americasarmy_cover" alt="America's Army box art" credit="United States Army &#183; Wikimedia Commons &#183; Public domain" />
-			<related>
-				<game title="Full Spectrum Warrior" year="2004" reason="Another military game, used for training" />
-			</related>
-		</game>
-
-		<game id="fullspectrum" sector="Defense" purpose="Games for Training" developer="pandemic">
-			<title>Full Spectrum Warrior</title>
-			<year>2004</year>
-			<summary>Command two infantry fire teams in urban combat; it grew out of a US Army training project.</summary>
-			<description>Instead of shooting directly, the player gives orders to two fire teams and must use cover, suppression and flanking. The game began as a US Army project with the Institute for Creative Technologies, and a separate military version was used for training.</description>
-			<learningGoal>Practise small-unit tactics and decision-making.</learningGoal>
-			<targetAudience>Adults; military trainees.</targetAudience>
+		<game id="cod4" sector="Defense" purpose="Advergames" developer="infinity-ward">
+			<title>Call of Duty 4: Modern Warfare</title>
+			<year>2007</year>
+			<summary>A hugely popular military shooter that presents modern soldiers and equipment in an appealing way.</summary>
+			<description>The campaign follows US Marines and British SAS operators through a modern conflict, and the online mode made the series one of the best-selling shooter franchises. Games like this are often seen as promoting military life and equipment, so the game is placed roughly in the defense advergames cell, next to recruitment games.</description>
+			<learningGoal>Get to know modern infantry roles, weapons and team tactics (entertainment-first, not a training tool).</learningGoal>
+			<targetAudience>Teenagers and adults who like shooters.</targetAudience>
 			<playerMode>Single-player and multiplayer</playerMode>
-			<access>Paid</access>
-			<platforms>
-				<platform ref="xbox" />
-				<platform ref="windows" />
-				<platform ref="playstation-2" />
-			</platforms>
-			<cover source="fullspectrum_cover" alt="Full Spectrum Warrior PC cover" credit="Pandemic Studios / THQ &#183; via Wikipedia (non-free cover, used for identification)" />
-			<related>
-				<game title="America's Army" year="2002" reason="Another military game, used to promote the army" />
-			</related>
-		</game>
-
-		<game id="themovies" sector="Marketing &amp; Communications" purpose="Production" developer="lionhead">
-			<title>The Movies</title>
-			<year>2005</year>
-			<summary>Run a Hollywood film studio and make your own films, which can be exported from the game.</summary>
-			<description>The player builds sets, hires actors and directors, and then edits films from scenes recorded in the game. The Sawyer and Smith taxonomy lists it under production, together with other tools for making machinima.</description>
-			<learningGoal>Learn the basics of filmmaking and film production management.</learningGoal>
-			<targetAudience>Teenagers and adults; amateur filmmakers.</targetAudience>
-			<playerMode>Single-player</playerMode>
 			<access>Paid</access>
 			<platforms>
 				<platform ref="windows" />
 				<platform ref="macos" />
+				<platform ref="playstation-3" />
+				<platform ref="xbox-360" />
 			</platforms>
-			<cover source="themovies_cover" alt="The Movies cover art" credit="Lionhead Studios / Activision &#183; via Wikipedia (non-free cover, used for identification)" />
+			<cover source="cod4_cover" alt="Call of Duty 4: Modern Warfare box art" credit="Activision / Infinity Ward &#183; via Wikipedia (non-free cover, used for identification)" />
+			<related>
+				<game title="Arma 3" year="2013" reason="Another military game, closer to real training" />
+			</related>
+		</game>
+
+		<game id="arma3" sector="Defense" purpose="Games for Training" developer="bohemia">
+			<title>Arma 3</title>
+			<year>2013</year>
+			<summary>A realistic open-world military simulation; the same engine and content are used in a professional training product.</summary>
+			<description>Arma 3 puts the player in a large sandbox with infantry, vehicles and aircraft and a strong focus on realism. Its developer also offers a separate military version, Virtual Battlespace, which armed forces use for tactical training, so the game fits the defense training cell well.</description>
+			<learningGoal>Practise small-unit tactics, coordination and decision-making in a realistic simulation.</learningGoal>
+			<targetAudience>Adults; military enthusiasts and trainees.</targetAudience>
+			<playerMode>Single-player and multiplayer</playerMode>
+			<access>Paid</access>
+			<platforms>
+				<platform ref="windows" />
+			</platforms>
+			<cover source="arma3_cover" alt="Arma 3 logo" credit="Bohemia Interactive &#183; Wikimedia Commons &#183; logo, used for identification" />
+			<related>
+				<game title="Call of Duty 4: Modern Warfare" year="2007" reason="Another military game, made for entertainment" />
+			</related>
+		</game>
+
+		<game id="gta5" sector="Marketing &amp; Communications" purpose="Production" developer="rockstar">
+			<title>Grand Theft Auto V</title>
+			<year>2013</year>
+			<summary>One of the best-selling games ever; its built-in Rockstar Editor lets players record and edit their own films.</summary>
+			<description>GTA V is an open-world action game set in the fictional state of San Andreas. Its Rockstar Editor gives players camera tools, filters and music to cut gameplay into short films, and the game is a very popular base for machinima, which the Sawyer and Smith taxonomy places in the production cell.</description>
+			<learningGoal>Learn the basics of camera work, editing and storytelling by making short films inside the game.</learningGoal>
+			<targetAudience>Adults (the game is rated 18+); amateur filmmakers and video creators.</targetAudience>
+			<playerMode>Single-player and multiplayer</playerMode>
+			<access>Paid</access>
+			<platforms>
+				<platform ref="windows" />
+				<platform ref="playstation-3" />
+				<platform ref="playstation-4" />
+				<platform ref="xbox-360" />
+				<platform ref="xbox-one" />
+			</platforms>
+			<cover source="gta5_cover" alt="Grand Theft Auto V cover art" credit="Rockstar Games &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
 				<game title="Civilization IV" year="2005" reason="Another commercial game repurposed for a new use" />
 			</related>
 		</game>
 
-		<game id="foldit" sector="Healthcare" purpose="Games for Science and Research" developer="uw-gcs">
-			<title>Foldit</title>
-			<year>2008</year>
-			<summary>A puzzle game in which players fold protein structures and contribute to real biochemistry research.</summary>
-			<description>Foldit turns protein folding into a competitive puzzle. Players manipulate a 3D protein model to reach the lowest-energy shape, and the best solutions are analysed by scientists. Player-found structures have been used in published research.</description>
-			<learningGoal>Understand protein structure and take part in crowdsourced scientific discovery.</learningGoal>
-			<targetAudience>Teenagers and adults; science enthusiasts and students of biology or chemistry.</targetAudience>
-			<playerMode>Single-player and multiplayer</playerMode>
+		<game id="eve" sector="Healthcare" purpose="Games for Science and Research" developer="ccp">
+			<title>EVE Online</title>
+			<year>2003</year>
+			<summary>A massively multiplayer space game that also ran a citizen-science project inside the game.</summary>
+			<description>EVE Online is known for its huge player-driven economy. In 2016 its Project Discovery mini-game asked players to classify real microscope images of cells for the Human Protein Atlas, so ordinary players helped biomedical research while playing.</description>
+			<learningGoal>Take part in crowdsourced science by classifying protein images from real research.</learningGoal>
+			<targetAudience>Teenagers and adults.</targetAudience>
+			<playerMode>Multiplayer</playerMode>
 			<access>Free</access>
 			<platforms>
 				<platform ref="windows" />
 				<platform ref="macos" />
-				<platform ref="linux" />
 			</platforms>
-			<cover source="foldit_cover" alt="Foldit: a player folding a protein" credit="Animation Research Labs, University of Washington &#183; Wikimedia Commons &#183; CC BY-SA 3.0 de" />
-			<link>https://fold.it</link>
+			<cover source="eve_cover" alt="EVE Online logo" credit="CCP Games &#183; Wikimedia Commons &#183; logo, used for identification" />
 			<related>
-				<game title="Brain Age" year="2005" reason="Another puzzle game with a serious purpose" />
+				<game title="Brain Age" year="2005" reason="Another game with a health or science side" />
 			</related>
 		</game>
 	</games>
