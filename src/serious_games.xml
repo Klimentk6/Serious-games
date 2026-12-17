@@ -5,13 +5,13 @@
 	<!NOTATION png  SYSTEM "image/png">
 
 	<!-- Covers: images are loaded from the web (Wikimedia Commons / Wikipedia); no image files are stored locally. -->
-	<!ENTITY minecraft_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/commons/8/84/Minecraft_Logo_%28higher_quality%29.png" NDATA png>
-	<!ENTITY kahoot_cover       SYSTEM "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kahoot_Logo.svg/960px-Kahoot_Logo.svg.png" NDATA png>
-	<!ENTITY justdance_cover    SYSTEM "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Just_Dance_logo.svg/960px-Just_Dance_logo.svg.png" NDATA png>
+	<!ENTITY minecraft_cover    SYSTEM "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/db/8d/d6db8ddf-4c14-6966-97c8-8bca2e3fcb18/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg" NDATA jpeg>
+	<!ENTITY kahoot_cover       SYSTEM "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/55/0f/ff550fbe-751b-0660-a4d3-03b293c4b477/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg" NDATA jpeg>
+	<!ENTITY justdance_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg" NDATA jpeg>
 	<!ENTITY ringfit_cover      SYSTEM "https://upload.wikimedia.org/wikipedia/en/0/0e/Ringfitadventure.jpg" NDATA jpeg>
-	<!ENTITY gt5_cover          SYSTEM "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Gran_Turismo_stylised_series_logo_%28black%29.svg/960px-Gran_Turismo_stylised_series_logo_%28black%29.svg.png" NDATA png>
-	<!ENTITY msfs_cover         SYSTEM "https://upload.wikimedia.org/wikipedia/en/6/68/Microsoft_Flight_Simulator_logo_%282020%29.png" NDATA png>
-	<!ENTITY arma3_cover        SYSTEM "https://upload.wikimedia.org/wikipedia/commons/f/fa/ArmA_3_Logo_%28Black%29.png" NDATA png>
+	<!ENTITY gt5_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/8/8b/GT5-boxart-final-EU.jpg" NDATA jpeg>
+	<!ENTITY msfs_cover         SYSTEM "https://cdn.akamai.steamstatic.com/steam/apps/1250410/library_600x900_2x.jpg" NDATA jpeg>
+	<!ENTITY arma3_cover        SYSTEM "https://cdn.akamai.steamstatic.com/steam/apps/107410/library_600x900_2x.jpg" NDATA jpeg>
 	<!ENTITY americasarmy_cover SYSTEM "https://upload.wikimedia.org/wikipedia/commons/c/c3/AA2GameCover.jpg" NDATA jpeg>
 ]>
 <catalogue xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="serious_games.xsd">
@@ -183,7 +183,7 @@
 				<platform ref="android" />
 				<platform ref="ios" />
 			</platforms>
-			<cover source="minecraft_cover" alt="Minecraft logo" credit="Mojang Studios &#183; via Wikipedia (non-free logo, used for identification)" />
+			<cover source="minecraft_cover" alt="Minecraft app icon" credit="Mojang Studios &#183; via the App Store (official app icon, used for identification)" />
 			<related>
 				<game title="Kahoot!" year="2013" reason="Another popular tool for learning in class" />
 			</related>
@@ -203,7 +203,7 @@
 				<platform ref="android" />
 				<platform ref="ios" />
 			</platforms>
-			<cover source="kahoot_cover" alt="Kahoot! logo" credit="Kahoot! &#183; via Wikipedia (non-free logo, used for identification)" />
+			<cover source="kahoot_cover" alt="Kahoot! app icon" credit="Kahoot! &#183; via the App Store (official app icon, used for identification)" />
 			<related>
 				<game title="Minecraft" year="2011" reason="Another popular game used in education" />
 			</related>
@@ -224,7 +224,7 @@
 				<platform ref="xbox-one" />
 				<platform ref="nintendo-switch" />
 			</platforms>
-			<cover source="justdance_cover" alt="Just Dance logo" credit="Ubisoft &#183; via Wikipedia (non-free logo, used for identification)" />
+			<cover source="justdance_cover" alt="Just Dance box art" credit="Ubisoft &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
 				<game title="Ring Fit Adventure" year="2019" reason="Another game used for fitness" />
 			</related>
@@ -261,7 +261,7 @@
 			<platforms>
 				<platform ref="playstation-3" />
 			</platforms>
-			<cover source="gt5_cover" alt="Gran Turismo logo" credit="Polyphony Digital / Sony Interactive Entertainment &#183; via Wikipedia (non-free logo, used for identification)" />
+			<cover source="gt5_cover" alt="Gran Turismo 5 box art" credit="Sony Computer Entertainment &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
 				<game title="Just Dance" year="2009" reason="Another popular game with a real-world use" />
 			</related>
@@ -297,7 +297,7 @@
 			<platforms>
 				<platform ref="windows" />
 			</platforms>
-			<cover source="arma3_cover" alt="Arma 3 logo" credit="Bohemia Interactive &#183; via Wikipedia (non-free logo, used for identification)" />
+			<cover source="arma3_cover" alt="Arma 3 cover art" credit="Bohemia Interactive &#183; via Steam (official cover, used for identification)" />
 			<related>
 				<game title="America's Army" year="2002" reason="Another military game, used to promote the army" />
 				<game title="Microsoft Flight Simulator" year="2020" reason="Another realistic simulation used for training" />
@@ -317,7 +317,7 @@
 				<platform ref="windows" />
 				<platform ref="xbox-series" />
 			</platforms>
-			<cover source="msfs_cover" alt="Microsoft Flight Simulator logo" credit="Xbox Game Studios &#183; via Wikipedia (non-free logo, used for identification)" />
+			<cover source="msfs_cover" alt="Microsoft Flight Simulator cover art" credit="Xbox Game Studios &#183; via Steam (official cover, used for identification)" />
 			<related>
 				<game title="Arma 3" year="2013" reason="Another realistic simulation used for training" />
 			</related>
