@@ -18,7 +18,6 @@
 
     <xsl:param name="sortOn">sector</xsl:param>
     <xsl:param name="sortOrder">ascending</xsl:param>
-    <xsl:param name="sortType">text</xsl:param>
 
     <xsl:param name="filterSector"></xsl:param>
     <xsl:param name="filterPurpose"></xsl:param>
@@ -89,7 +88,6 @@ var state = {
     showId: "",
     sortOn: "sector",
     sortOrder: "ascending",
-    sortType: "text",
     filterSector: "",
     filterPurpose: ""
 };
@@ -121,8 +119,7 @@ function updateContent() {
 function applyControls() {
     var sort = document.getElementById("sortSelect").value.split("|");
     state.sortOn = sort[0];
-    state.sortOrder = sort[1] || "ascending";
-    state.sortType = sort[2] || "text";
+    state.sortOrder = sort[1];
     state.filterSector = document.getElementById("sectorSelect").value;
     state.filterPurpose = document.getElementById("purposeSelect").value;
     updateContent();
@@ -131,7 +128,6 @@ function applyControls() {
 function resetControls() {
     state.sortOn = "sector";
     state.sortOrder = "ascending";
-    state.sortType = "text";
     state.filterSector = "";
     state.filterPurpose = "";
     updateContent();
@@ -191,12 +187,12 @@ initialize();
             <label>
                 <span>Sort by</span>
                 <select id="sortSelect" onchange="applyControls()">
-                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'sector|ascending|text'" /><xsl:with-param name="label" select="'Sector, then purpose (A&#8211;Z)'" /></xsl:call-template>
-                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'sector|descending|text'" /><xsl:with-param name="label" select="'Sector, then purpose (Z&#8211;A)'" /></xsl:call-template>
-                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'purpose|ascending|text'" /><xsl:with-param name="label" select="'Purpose, then sector (A&#8211;Z)'" /></xsl:call-template>
-                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'purpose|descending|text'" /><xsl:with-param name="label" select="'Purpose, then sector (Z&#8211;A)'" /></xsl:call-template>
-                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'title|ascending|text'" /><xsl:with-param name="label" select="'Title A&#8211;Z'" /></xsl:call-template>
-                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'title|descending|text'" /><xsl:with-param name="label" select="'Title Z&#8211;A'" /></xsl:call-template>
+                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'sector|ascending'" /><xsl:with-param name="label" select="'Sector, then purpose (A&#8211;Z)'" /></xsl:call-template>
+                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'sector|descending'" /><xsl:with-param name="label" select="'Sector, then purpose (Z&#8211;A)'" /></xsl:call-template>
+                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'purpose|ascending'" /><xsl:with-param name="label" select="'Purpose, then sector (A&#8211;Z)'" /></xsl:call-template>
+                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'purpose|descending'" /><xsl:with-param name="label" select="'Purpose, then sector (Z&#8211;A)'" /></xsl:call-template>
+                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'title|ascending'" /><xsl:with-param name="label" select="'Title A&#8211;Z'" /></xsl:call-template>
+                    <xsl:call-template name="sortOption"><xsl:with-param name="value" select="'title|descending'" /><xsl:with-param name="label" select="'Title Z&#8211;A'" /></xsl:call-template>
                 </select>
             </label>
 
@@ -234,7 +230,7 @@ initialize();
         <xsl:param name="value" />
         <xsl:param name="label" />
         <option value="{$value}">
-            <xsl:if test="$value = concat($sortOn, '|', $sortOrder, '|', $sortType)">
+            <xsl:if test="$value = concat($sortOn, '|', $sortOrder)">
                 <xsl:attribute name="selected">selected</xsl:attribute>
             </xsl:if>
             <xsl:value-of select="$label" />
@@ -258,7 +254,7 @@ initialize();
         <div class="grid">
             <xsl:for-each select="/catalogue/games/game">
                 <!-- two-level sort: the selected key (an element OR an attribute with that name), then the second key -->
-                <xsl:sort select="@*[name() = $sortOn] | *[name() = $sortOn]" data-type="{$sortType}" order="{$sortOrder}" />
+                <xsl:sort select="@*[name() = $sortOn] | *[name() = $sortOn]" data-type="text" order="{$sortOrder}" />
                 <xsl:sort select="@*[name() = $secondary] | *[name() = $secondary]" data-type="text" order="ascending" />
 
                 <xsl:if test="($filterSector = '' or @sector = $filterSector) and ($filterPurpose = '' or @purpose = $filterPurpose)">
