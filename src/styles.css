@@ -76,8 +76,8 @@ body.static .showMoreBut { display: none; }
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14); }
-/* cover: all images are landscape photos or screenshots, so they fill the card */
-.card-img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; background: #e5e7eb; }
+/* contain: logos and box art have different proportions - nothing is cropped */
+.card-img { width: 100%; aspect-ratio: 3 / 2; object-fit: contain; display: block; background: #fff; padding: 16px; }
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 16px; }
 .card-body h2 { margin: 0 0 8px; font-size: 1.2rem; }
 .card-body h2 small, .details h1 small { font-weight: 400; color: var(--muted); font-size: 0.8em; }
@@ -132,7 +132,7 @@ body.static .showMoreBut { display: none; }
     padding: 24px;
 }
 .details-figure { margin: 0; align-self: start; }
-.details-img { width: 100%; max-height: 420px; object-fit: contain; background: #e5e7eb; border-radius: var(--radius); }
+.details-img { width: 100%; max-height: 420px; object-fit: contain; background: #fff; border: 1px solid var(--border); padding: 16px; border-radius: var(--radius); }
 .details-figure figcaption { margin-top: 6px; font-size: .8rem; }
 .credit { display: block; color: var(--muted); font-size: .72rem; }
 .details h1 { margin: 0 0 12px; }
