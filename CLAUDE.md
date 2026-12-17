@@ -74,7 +74,7 @@ Chromium-based browsers do not load the XSL over `file://`, so a development ser
 - The data about the games is a short description based on public information. Check it against official sources (especially years and platforms) before relying on it.
 - **Images: web addresses only, nothing is stored locally** (there is no `images/` folder). Every `<!ENTITY name SYSTEM "https://..." NDATA jpeg|png>` in the `DOCTYPE` points to Wikimedia Commons or Wikipedia. An internet connection is needed; without it `onerror` hides the broken image and the rest keeps working.
 - Every `cover` has `alt` and `credit` (author, source, licence), which is shown under the image on the details page and as the `title` on the card.
-- Notes about specific images: most covers and logos are non-free images from Wikipedia, used only to identify the game; America's Army is public domain. For logos that are SVG files (Kahoot!) a PNG thumbnail is used.
+- Notes about specific images: Minecraft, Kahoot!, Just Dance, Ring Fit Adventure and Gran Turismo 5 use free photos or screenshots from Wikimedia Commons (CC0, CC BY or CC BY-SA, credited in the `credit` attribute). Arma 3, Microsoft Flight Simulator and America's Army (the Proving Grounds title of the series) use promotional images from the Steam CDN, only to identify the game. All images are loaded from the web, not stored locally.
 - New image: `<!ENTITY name SYSTEM "url" NDATA jpeg>` + `<cover source="name" alt="..." credit="..."/>` (the same applies to `gallery/image`).
 - Not verified in Firefox or Safari. Firefox has no `unparsed-entity-uri` in some modes, which is why `imageUrlsMap` is used.
 - Browsers are phasing out XSLT support. Chromium-based browsers already show a warning banner.

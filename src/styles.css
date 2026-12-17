@@ -76,8 +76,8 @@ body.static .showMoreBut { display: none; }
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14); }
-/* contain: covers have different proportions (boxes, logos, screenshots) - nothing is cropped */
-.card-img { width: 100%; aspect-ratio: 3 / 2; object-fit: contain; display: block; background: #e5e7eb; }
+/* cover: all images are landscape photos or screenshots, so they fill the card */
+.card-img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; background: #e5e7eb; }
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 16px; }
 .card-body h2 { margin: 0 0 8px; font-size: 1.2rem; }
 .card-body h2 small, .details h1 small { font-weight: 400; color: var(--muted); font-size: 0.8em; }
