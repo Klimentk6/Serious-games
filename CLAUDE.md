@@ -38,7 +38,7 @@ A catalogue of serious video games based on XML with text and graphic content.
 | Kahoot! | Education x Games for Education | Learning |
 | Just Dance | Healthcare x Games for Health | Cybertherapy / Exergaming |
 | Ring Fit Adventure | Healthcare x Games for Health | Cybertherapy / Exergaming |
-| Gran Turismo 5 | Marketing & Communications x Advergames | Brand advertising & recruitment (Nissan GT Academy) |
+| Gran Turismo 7 | Marketing & Communications x Advergames | Brand advertising & recruitment (Nissan GT Academy) |
 | America's Army | Defense x Advergames | Recruitment & Propaganda |
 | Arma 3 | Defense x Games for Training | Soldier/Support Training |
 | Microsoft Flight Simulator | Industry x Games for Training | Training |
@@ -74,7 +74,7 @@ Chromium-based browsers do not load the XSL over `file://`, so a development ser
 - The data about the games is a short description based on public information. Check it against official sources (especially years and platforms) before relying on it.
 - **Images: web addresses only, nothing is stored locally** (there is no `images/` folder). Every `<!ENTITY name SYSTEM "https://..." NDATA jpeg|png>` in the `DOCTYPE` points to Wikimedia Commons or Wikipedia. An internet connection is needed; without it `onerror` hides the broken image and the rest keeps working.
 - Every `cover` has `alt` and `credit` (author, source, licence), which is shown under the image on the details page and as the `title` on the card.
-- Notes about specific images: every game uses its official thumbnail: box art from Wikipedia (Just Dance, Ring Fit Adventure, Gran Turismo 5; America's Army is public domain), the Steam cover (Arma 3, Microsoft Flight Simulator) or the official App Store icon (Minecraft, Kahoot!, which have no box art). Used only to identify the game. All images are loaded from the web, not stored locally.
+- Notes about specific images: each game uses an official cover or thumbnail chosen by the project owner: Minecraft (Xbox Store), Kahoot! (a classroom screenshot from Tech & Learning), Just Dance (cover of Just Dance 2020, from Spotify), Microsoft Flight Simulator (Microsoft Store), Gran Turismo 7 (PlayStation), Ring Fit Adventure and America's Army (Wikipedia; the latter is public domain) and Arma 3 (Steam). Used only to identify the game. All images are loaded from the web, not stored locally.
 - New image: `<!ENTITY name SYSTEM "url" NDATA jpeg>` + `<cover source="name" alt="..." credit="..."/>` (the same applies to `gallery/image`).
 - Not verified in Firefox or Safari. Firefox has no `unparsed-entity-uri` in some modes, which is why `imageUrlsMap` is used.
 - Browsers are phasing out XSLT support. Chromium-based browsers already show a warning banner.

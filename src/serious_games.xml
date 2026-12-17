@@ -5,12 +5,12 @@
 	<!NOTATION png  SYSTEM "image/png">
 
 	<!-- Covers: images are loaded from the web (Wikimedia Commons / Wikipedia); no image files are stored locally. -->
-	<!ENTITY minecraft_cover    SYSTEM "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/db/8d/d6db8ddf-4c14-6966-97c8-8bca2e3fcb18/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg" NDATA jpeg>
-	<!ENTITY kahoot_cover       SYSTEM "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/55/0f/ff550fbe-751b-0660-a4d3-03b293c4b477/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg" NDATA jpeg>
-	<!ENTITY justdance_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg" NDATA jpeg>
+	<!ENTITY minecraft_cover    SYSTEM "https://store-images.s-microsoft.com/image/apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70" NDATA jpeg>
+	<!ENTITY kahoot_cover       SYSTEM "https://cdn.mos.cms.futurecdn.net/oRMtEHPj8CxAvJ5P9BUp36.jpg" NDATA jpeg>
+	<!ENTITY justdance_cover    SYSTEM "https://i.scdn.co/image/ab67616d0000b273e2504e47796b0d7a1f4ad945" NDATA jpeg>
 	<!ENTITY ringfit_cover      SYSTEM "https://upload.wikimedia.org/wikipedia/en/0/0e/Ringfitadventure.jpg" NDATA jpeg>
-	<!ENTITY gt5_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/8/8b/GT5-boxart-final-EU.jpg" NDATA jpeg>
-	<!ENTITY msfs_cover         SYSTEM "https://cdn.akamai.steamstatic.com/steam/apps/1250410/library_600x900_2x.jpg" NDATA jpeg>
+	<!ENTITY gt7_cover          SYSTEM "https://image.api.playstation.com/vulcan/ap/rnd/202202/2806/xreKEb65CYM6LKfzgiNLFKlV.png" NDATA png>
+	<!ENTITY msfs_cover         SYSTEM "https://store-images.s-microsoft.com/image/apps.1351.14377492558798445.319163e9-0c55-4be6-a4bb-aa431ab21aa6.9628d866-9893-4b50-948d-498b4cd57d5c" NDATA jpeg>
 	<!ENTITY arma3_cover        SYSTEM "https://cdn.akamai.steamstatic.com/steam/apps/107410/library_600x900_2x.jpg" NDATA jpeg>
 	<!ENTITY americasarmy_cover SYSTEM "https://upload.wikimedia.org/wikipedia/commons/c/c3/AA2GameCover.jpg" NDATA jpeg>
 ]>
@@ -154,8 +154,8 @@
 		<platform id="windows">Windows</platform>
 		<platform id="macos">macOS</platform>
 		<platform id="web">Web browser</platform>
-		<platform id="playstation-3">PlayStation 3</platform>
 		<platform id="playstation-4">PlayStation 4</platform>
+		<platform id="playstation-5">PlayStation 5</platform>
 		<platform id="xbox-one">Xbox One</platform>
 		<platform id="xbox-series">Xbox Series X|S</platform>
 		<platform id="nintendo-switch">Nintendo Switch</platform>
@@ -183,7 +183,7 @@
 				<platform ref="android" />
 				<platform ref="ios" />
 			</platforms>
-			<cover source="minecraft_cover" alt="Minecraft app icon" credit="Mojang Studios &#183; via the App Store (official app icon, used for identification)" />
+			<cover source="minecraft_cover" alt="Minecraft cover art" credit="Mojang Studios &#183; via the Xbox Store (official cover, used for identification)" />
 			<related>
 				<game title="Kahoot!" year="2013" reason="Another popular tool for learning in class" />
 			</related>
@@ -203,7 +203,7 @@
 				<platform ref="android" />
 				<platform ref="ios" />
 			</platforms>
-			<cover source="kahoot_cover" alt="Kahoot! app icon" credit="Kahoot! &#183; via the App Store (official app icon, used for identification)" />
+			<cover source="kahoot_cover" alt="Kahoot! on a classroom screen" credit="Kahoot! &#183; via Tech &amp; Learning (used for identification)" />
 			<related>
 				<game title="Minecraft" year="2011" reason="Another popular game used in education" />
 			</related>
@@ -224,7 +224,7 @@
 				<platform ref="xbox-one" />
 				<platform ref="nintendo-switch" />
 			</platforms>
-			<cover source="justdance_cover" alt="Just Dance box art" credit="Ubisoft &#183; via Wikipedia (non-free cover, used for identification)" />
+			<cover source="justdance_cover" alt="Just Dance cover art (Just Dance 2020)" credit="Ubisoft &#183; via Spotify (official cover, used for identification)" />
 			<related>
 				<game title="Ring Fit Adventure" year="2019" reason="Another game used for fitness" />
 			</related>
@@ -245,23 +245,24 @@
 			<cover source="ringfit_cover" alt="Ring Fit Adventure box art" credit="Nintendo &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
 				<game title="Just Dance" year="2009" reason="Another game used for fitness" />
-				<game title="Gran Turismo 5" year="2010" reason="Another popular game with a real-world use" />
+				<game title="Gran Turismo 7" year="2022" reason="Another popular game with a real-world use" />
 			</related>
 		</game>
 
-		<game id="gt5" sector="Marketing &amp; Communications" purpose="Advergames" developer="polyphony">
-			<title>Gran Turismo 5</title>
-			<year>2010</year>
-			<summary>A famous PlayStation racing simulator that Nissan used to find and train real racing drivers.</summary>
-			<description>Gran Turismo is known for very realistic driving and hundreds of real cars. Through the GT Academy competition, Nissan used the game to promote its brand and recruit the best players, who then trained and raced in real cars. This makes it a good example of a game used for marketing and recruitment.</description>
+		<game id="gt7" sector="Marketing &amp; Communications" purpose="Advergames" developer="polyphony">
+			<title>Gran Turismo 7</title>
+			<year>2022</year>
+			<summary>A famous PlayStation racing simulator from the series that Nissan used to find and train real racing drivers.</summary>
+			<description>Gran Turismo is known for very realistic driving and hundreds of real cars. Through the GT Academy competition, Nissan used games of the series to promote its brand and recruit the best players, who then trained and raced in real cars. Gran Turismo 7 continues this idea with official online championships, which makes the series a good example of games used for marketing and recruitment.</description>
 			<learningGoal>Learn racing lines, car control and motorsport basics in a realistic simulation.</learningGoal>
 			<targetAudience>Teenagers and adults; car and motorsport fans.</targetAudience>
 			<playerMode>Single-player and multiplayer</playerMode>
 			<access>Paid</access>
 			<platforms>
-				<platform ref="playstation-3" />
+				<platform ref="playstation-4" />
+				<platform ref="playstation-5" />
 			</platforms>
-			<cover source="gt5_cover" alt="Gran Turismo 5 box art" credit="Sony Computer Entertainment &#183; via Wikipedia (non-free cover, used for identification)" />
+			<cover source="gt7_cover" alt="Gran Turismo 7 cover art" credit="Polyphony Digital / Sony Interactive Entertainment &#183; via PlayStation (official cover, used for identification)" />
 			<related>
 				<game title="Just Dance" year="2009" reason="Another popular game with a real-world use" />
 			</related>
@@ -317,7 +318,7 @@
 				<platform ref="windows" />
 				<platform ref="xbox-series" />
 			</platforms>
-			<cover source="msfs_cover" alt="Microsoft Flight Simulator cover art" credit="Xbox Game Studios &#183; via Steam (official cover, used for identification)" />
+			<cover source="msfs_cover" alt="Microsoft Flight Simulator cover art" credit="Xbox Game Studios &#183; via the Microsoft Store (official cover, used for identification)" />
 			<related>
 				<game title="Arma 3" year="2013" reason="Another realistic simulation used for training" />
 			</related>
