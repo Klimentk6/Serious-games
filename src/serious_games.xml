@@ -4,15 +4,15 @@
 	<!NOTATION jpeg SYSTEM "image/jpeg">
 	<!NOTATION png  SYSTEM "image/png">
 
-	<!-- Covers: images are loaded from the web (Wikimedia Commons / Wikipedia); no image files are stored locally. -->
-	<!ENTITY minecraft_cover    SYSTEM "https://store-images.s-microsoft.com/image/apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70" NDATA jpeg>
-	<!ENTITY kahoot_cover       SYSTEM "https://cdn.mos.cms.futurecdn.net/oRMtEHPj8CxAvJ5P9BUp36.jpg" NDATA jpeg>
-	<!ENTITY justdance_cover    SYSTEM "https://i.scdn.co/image/ab67616d0000b273e2504e47796b0d7a1f4ad945" NDATA jpeg>
-	<!ENTITY ringfit_cover      SYSTEM "https://upload.wikimedia.org/wikipedia/en/0/0e/Ringfitadventure.jpg" NDATA jpeg>
-	<!ENTITY gt7_cover          SYSTEM "https://image.api.playstation.com/vulcan/ap/rnd/202202/2806/xreKEb65CYM6LKfzgiNLFKlV.png" NDATA png>
-	<!ENTITY msfs_cover         SYSTEM "https://store-images.s-microsoft.com/image/apps.1351.14377492558798445.319163e9-0c55-4be6-a4bb-aa431ab21aa6.9628d866-9893-4b50-948d-498b4cd57d5c" NDATA jpeg>
-	<!ENTITY arma3_cover        SYSTEM "https://cdn.akamai.steamstatic.com/steam/apps/107410/library_600x900_2x.jpg" NDATA jpeg>
-	<!ENTITY americasarmy_cover SYSTEM "https://upload.wikimedia.org/wikipedia/commons/c/c3/AA2GameCover.jpg" NDATA jpeg>
+	<!-- Covers: image files are stored locally in the images/ folder. -->
+	<!ENTITY minecraft_cover    SYSTEM "images/minecraft.jpg" NDATA jpeg>
+	<!ENTITY kahoot_cover       SYSTEM "images/kahoot.jpg" NDATA jpeg>
+	<!ENTITY justdance_cover    SYSTEM "images/justdance.jpg" NDATA jpeg>
+	<!ENTITY ringfit_cover      SYSTEM "images/ringfit.jpg" NDATA jpeg>
+	<!ENTITY gt7_cover          SYSTEM "images/gt7.jpg" NDATA jpeg>
+	<!ENTITY msfs_cover         SYSTEM "images/msfs.jpg" NDATA jpeg>
+	<!ENTITY arma3_cover        SYSTEM "images/arma3.jpg" NDATA jpeg>
+	<!ENTITY americasarmy_cover SYSTEM "images/americasarmy.jpg" NDATA jpeg>
 ]>
 <catalogue xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="serious_games.xsd">
 

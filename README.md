@@ -91,7 +91,7 @@ xsltproc --stringparam loadDocument false --stringparam sortOn purpose serious_g
 
 ## Images
 
-Images are **not stored in the repository**. Like in the hotel catalogue example this project is based on, the entities in the `DOCTYPE` point to images hosted on Wikimedia Commons and Wikipedia. If an image cannot be loaded (for example, without internet), it is simply hidden and the rest of the page keeps working.
+Images are **stored in the repository** in `src/images/` (one thumbnail per game). The entities in the `DOCTYPE` point to them with relative paths (for example `SYSTEM "images/minecraft.jpg"`), so the page works without internet. If an image file is missing, it is simply hidden and the rest of the page keeps working.
 
 Every image has a `credit` attribute with its author, source and licence, shown under the picture on the detail page. Several covers are non-free box art used only to identify the game.
 
