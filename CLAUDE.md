@@ -38,12 +38,12 @@ A catalogue of serious video games based on XML with text and graphic content.
 | Kahoot! | Education x Games for Education | Learning |
 | Just Dance | Healthcare x Games for Health | Cybertherapy / Exergaming |
 | Ring Fit Adventure | Healthcare x Games for Health | Cybertherapy / Exergaming |
-| Pokémon GO | Healthcare x Games for Health | Cybertherapy / Exergaming |
+| Gran Turismo 5 | Marketing & Communications x Advergames | Brand advertising & recruitment (Nissan GT Academy) |
 | America's Army | Defense x Advergames | Recruitment & Propaganda |
 | Arma 3 | Defense x Games for Training | Soldier/Support Training |
 | Microsoft Flight Simulator | Industry x Games for Training | Training |
 
-All 8 games are well-known titles chosen so that they genuinely fit their cell; they are not taken from the sources. Games that fit badly (for example Call of Duty, GTA V, Clash of Clans) were removed on purpose. 4 of 7 sectors and 4 of 7 purposes are used.
+All 8 games are well-known titles chosen so that they genuinely fit their cell; they are not taken from the sources. Games that fit badly (for example Call of Duty, GTA V, Clash of Clans) were removed on purpose. 5 of 7 sectors and 4 of 7 purposes are used.
 
 ## How the XSLT works
 - Parameters: `loadDocument`, `showAll`, `showId`, `sortOn`, `sortOrder`, `filterSector`, `filterPurpose`. Two views: a list of cards and the details of one game. The 49 cells stay in the XML and are used for the "Taxonomy cell" text in the details.
@@ -74,7 +74,7 @@ Chromium-based browsers do not load the XSL over `file://`, so a development ser
 - The data about the games is a short description based on public information. Check it against official sources (especially years and platforms) before relying on it.
 - **Images: web addresses only, nothing is stored locally** (there is no `images/` folder). Every `<!ENTITY name SYSTEM "https://..." NDATA jpeg|png>` in the `DOCTYPE` points to Wikimedia Commons or Wikipedia. An internet connection is needed; without it `onerror` hides the broken image and the rest keeps working.
 - Every `cover` has `alt` and `credit` (author, source, licence), which is shown under the image on the details page and as the `title` on the card.
-- Notes about specific images: most covers and logos are non-free images from Wikipedia, used only to identify the game; America's Army is public domain. For logos that are SVG files (Pokémon GO, Kahoot!) a PNG thumbnail is used.
+- Notes about specific images: most covers and logos are non-free images from Wikipedia, used only to identify the game; America's Army is public domain. For logos that are SVG files (Kahoot!) a PNG thumbnail is used.
 - New image: `<!ENTITY name SYSTEM "url" NDATA jpeg>` + `<cover source="name" alt="..." credit="..."/>` (the same applies to `gallery/image`).
 - Not verified in Firefox or Safari. Firefox has no `unparsed-entity-uri` in some modes, which is why `imageUrlsMap` is used.
 - Browsers are phasing out XSLT support. Chromium-based browsers already show a warning banner.

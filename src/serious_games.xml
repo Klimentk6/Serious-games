@@ -7,7 +7,7 @@
 	<!-- Covers: images are loaded from the web (Wikimedia Commons / Wikipedia); no image files are stored locally. -->
 	<!ENTITY minecraft_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/commons/8/84/Minecraft_Logo_%28higher_quality%29.png" NDATA png>
 	<!ENTITY kahoot_cover       SYSTEM "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kahoot_Logo.svg/960px-Kahoot_Logo.svg.png" NDATA png>
-	<!ENTITY pokemongo_cover    SYSTEM "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Pokemon_Go.svg/960px-Pokemon_Go.svg.png" NDATA png>
+	<!ENTITY gt5_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/8/8b/GT5-boxart-final-EU.jpg" NDATA jpeg>
 	<!ENTITY justdance_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg" NDATA jpeg>
 	<!ENTITY ringfit_cover      SYSTEM "https://upload.wikimedia.org/wikipedia/en/0/0e/Ringfitadventure.jpg" NDATA jpeg>
 	<!ENTITY msfs_cover         SYSTEM "https://upload.wikimedia.org/wikipedia/en/8/84/Microsoft_Flight_Simulator_2020_cover_art.png" NDATA png>
@@ -132,9 +132,9 @@
 			<name>Nintendo</name>
 			<country>Japan</country>
 		</developer>
-		<developer id="niantic" kind="Commercial">
-			<name>Niantic</name>
-			<country>United States</country>
+		<developer id="polyphony" kind="Commercial">
+			<name>Polyphony Digital</name>
+			<country>Japan</country>
 		</developer>
 		<developer id="asobo" kind="Commercial">
 			<name>Asobo Studio</name>
@@ -154,6 +154,7 @@
 		<platform id="windows">Windows</platform>
 		<platform id="macos">macOS</platform>
 		<platform id="web">Web browser</platform>
+		<platform id="playstation-3">PlayStation 3</platform>
 		<platform id="playstation-4">PlayStation 4</platform>
 		<platform id="xbox-one">Xbox One</platform>
 		<platform id="xbox-series">Xbox Series X|S</platform>
@@ -244,26 +245,25 @@
 			<cover source="ringfit_cover" alt="Ring Fit Adventure box art" credit="Nintendo &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
 				<game title="Just Dance" year="2009" reason="Another game used for fitness" />
-				<game title="Pok&#233;mon GO" year="2016" reason="Another game that gets players moving" />
+				<game title="Gran Turismo 5" year="2010" reason="Another popular game with a real-world use" />
 			</related>
 		</game>
 
-		<game id="pokemongo" sector="Healthcare" purpose="Games for Health" developer="niantic">
-			<title>Pok&#233;mon GO</title>
-			<year>2016</year>
-			<summary>A mobile game in which players walk around the real world to catch Pok&#233;mon.</summary>
-			<description>Pok&#233;mon GO uses the phone's GPS and camera, so playing means going outside and walking. Studies have linked it to more daily steps, which is why it is often mentioned as a game that encourages physical activity.</description>
-			<learningGoal>Encourage walking and being active outdoors.</learningGoal>
-			<targetAudience>Children, teenagers and adults.</targetAudience>
+		<game id="gt5" sector="Marketing &amp; Communications" purpose="Advergames" developer="polyphony">
+			<title>Gran Turismo 5</title>
+			<year>2010</year>
+			<summary>A famous PlayStation racing simulator that Nissan used to find and train real racing drivers.</summary>
+			<description>Gran Turismo is known for very realistic driving and hundreds of real cars. Through the GT Academy competition, Nissan used the game to promote its brand and recruit the best players, who then trained and raced in real cars. This makes it a good example of a game used for marketing and recruitment.</description>
+			<learningGoal>Learn racing lines, car control and motorsport basics in a realistic simulation.</learningGoal>
+			<targetAudience>Teenagers and adults; car and motorsport fans.</targetAudience>
 			<playerMode>Single-player and multiplayer</playerMode>
-			<access>Free</access>
+			<access>Paid</access>
 			<platforms>
-				<platform ref="android" />
-				<platform ref="ios" />
+				<platform ref="playstation-3" />
 			</platforms>
-			<cover source="pokemongo_cover" alt="Pok&#233;mon GO logo" credit="Niantic &#183; via Wikipedia (non-free logo or cover, used for identification)" />
+			<cover source="gt5_cover" alt="Gran Turismo 5 box art" credit="Sony Computer Entertainment &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
-				<game title="Ring Fit Adventure" year="2019" reason="Another game that gets players moving" />
+				<game title="Just Dance" year="2009" reason="Another popular game with a real-world use" />
 			</related>
 		</game>
 

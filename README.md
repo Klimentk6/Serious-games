@@ -39,7 +39,7 @@ Simple keys and references are used for sectors, purposes, developers and platfo
 | Kahoot! | Education × Games for Education |
 | Just Dance | Healthcare × Games for Health |
 | Ring Fit Adventure | Healthcare × Games for Health |
-| Pokémon GO | Healthcare × Games for Health |
+| Gran Turismo 5 | Marketing & Communications × Advergames |
 | America's Army | Defense × Advergames |
 | Arma 3 | Defense × Games for Training |
 | Microsoft Flight Simulator | Industry × Games for Training |
