@@ -36,15 +36,15 @@ Simple keys and references are used for sectors, purposes, developers and platfo
 | Game | Sector × Purpose |
 |---|---|
 | Minecraft | Education × Games for Education |
-| Assassin's Creed II | Education × Games for Education |
-| Pokémon GO | Healthcare × Games for Health |
+| Kahoot! | Education × Games for Education |
 | Just Dance | Healthcare × Games for Health |
-| Call of Duty 4: Modern Warfare | Defense × Advergames |
+| Ring Fit Adventure | Healthcare × Games for Health |
+| Pokémon GO | Healthcare × Games for Health |
+| America's Army | Defense × Advergames |
+| Arma 3 | Defense × Games for Training |
 | Microsoft Flight Simulator | Industry × Games for Training |
-| Grand Theft Auto V | Marketing & Communications × Production |
-| Clash of Clans | Marketing & Communications × Advergames |
 
-The games are well-known titles chosen to fit the sector and purpose filters roughly; they are not all classified this way in the sources (the taxonomy presentation and B. Bontchev, *Serious Games for and as Cultural Heritage*, 2015). The descriptions are short summaries based on public information; check them against official sources before relying on them.
+The games are well-known titles chosen so that they fit their sector and purpose. They are not all named in the taxonomy sources (the Sawyer & Smith presentation and B. Bontchev, *Serious Games for and as Cultural Heritage*, 2015). The descriptions are short summaries based on public information; check them against official sources before relying on them.
 
 ## The web page
 

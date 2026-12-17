@@ -5,14 +5,14 @@
 	<!NOTATION png  SYSTEM "image/png">
 
 	<!-- Covers: images are loaded from the web (Wikimedia Commons / Wikipedia); no image files are stored locally. -->
-	<!ENTITY ac2_cover        SYSTEM "https://upload.wikimedia.org/wikipedia/en/7/77/Assassins_Creed_2_Box_Art.JPG" NDATA jpeg>
-	<!ENTITY cod4_cover       SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/5f/Call_of_Duty_4_Modern_Warfare.jpg" NDATA jpeg>
-	<!ENTITY gta5_cover       SYSTEM "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" NDATA png>
-	<!ENTITY minecraft_cover  SYSTEM "https://upload.wikimedia.org/wikipedia/commons/8/84/Minecraft_Logo_%28higher_quality%29.png" NDATA png>
-	<!ENTITY pokemongo_cover  SYSTEM "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Pokemon_Go.svg/960px-Pokemon_Go.svg.png" NDATA png>
-	<!ENTITY justdance_cover  SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg" NDATA jpeg>
-	<!ENTITY msfs_cover       SYSTEM "https://upload.wikimedia.org/wikipedia/en/8/84/Microsoft_Flight_Simulator_2020_cover_art.png" NDATA png>
-	<!ENTITY coc_cover        SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/59/Clash_of_Clans_Logo.png" NDATA png>
+	<!ENTITY minecraft_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/commons/8/84/Minecraft_Logo_%28higher_quality%29.png" NDATA png>
+	<!ENTITY kahoot_cover       SYSTEM "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kahoot_Logo.svg/960px-Kahoot_Logo.svg.png" NDATA png>
+	<!ENTITY pokemongo_cover    SYSTEM "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Pokemon_Go.svg/960px-Pokemon_Go.svg.png" NDATA png>
+	<!ENTITY justdance_cover    SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg" NDATA jpeg>
+	<!ENTITY ringfit_cover      SYSTEM "https://upload.wikimedia.org/wikipedia/en/0/0e/Ringfitadventure.jpg" NDATA jpeg>
+	<!ENTITY msfs_cover         SYSTEM "https://upload.wikimedia.org/wikipedia/en/8/84/Microsoft_Flight_Simulator_2020_cover_art.png" NDATA png>
+	<!ENTITY arma3_cover        SYSTEM "https://upload.wikimedia.org/wikipedia/commons/f/fa/ArmA_3_Logo_%28Black%29.png" NDATA png>
+	<!ENTITY americasarmy_cover SYSTEM "https://upload.wikimedia.org/wikipedia/commons/c/c3/AA2GameCover.jpg" NDATA jpeg>
 ]>
 <catalogue xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="serious_games.xsd">
 
@@ -116,25 +116,21 @@
 	</taxonomy>
 
 	<developers>
-		<developer id="ubisoft-montreal" kind="Commercial">
-			<name>Ubisoft Montreal</name>
-			<country>Canada</country>
+		<developer id="mojang" kind="Commercial">
+			<name>Mojang Studios</name>
+			<country>Sweden</country>
+		</developer>
+		<developer id="kahoot" kind="Commercial">
+			<name>Kahoot!</name>
+			<country>Norway</country>
 		</developer>
 		<developer id="ubisoft-paris" kind="Commercial">
 			<name>Ubisoft Paris</name>
 			<country>France</country>
 		</developer>
-		<developer id="infinity-ward" kind="Commercial">
-			<name>Infinity Ward</name>
-			<country>United States</country>
-		</developer>
-		<developer id="rockstar" kind="Commercial">
-			<name>Rockstar North</name>
-			<country>United Kingdom</country>
-		</developer>
-		<developer id="mojang" kind="Commercial">
-			<name>Mojang Studios</name>
-			<country>Sweden</country>
+		<developer id="nintendo" kind="Commercial">
+			<name>Nintendo</name>
+			<country>Japan</country>
 		</developer>
 		<developer id="niantic" kind="Commercial">
 			<name>Niantic</name>
@@ -144,18 +140,21 @@
 			<name>Asobo Studio</name>
 			<country>France</country>
 		</developer>
-		<developer id="supercell" kind="Commercial">
-			<name>Supercell</name>
-			<country>Finland</country>
+		<developer id="bohemia" kind="Commercial">
+			<name>Bohemia Interactive</name>
+			<country>Czech Republic</country>
+		</developer>
+		<developer id="us-army" kind="Government">
+			<name>United States Army</name>
+			<country>United States</country>
 		</developer>
 	</developers>
 
 	<platforms>
 		<platform id="windows">Windows</platform>
 		<platform id="macos">macOS</platform>
-		<platform id="playstation-3">PlayStation 3</platform>
+		<platform id="web">Web browser</platform>
 		<platform id="playstation-4">PlayStation 4</platform>
-		<platform id="xbox-360">Xbox 360</platform>
 		<platform id="xbox-one">Xbox One</platform>
 		<platform id="xbox-series">Xbox Series X|S</platform>
 		<platform id="nintendo-switch">Nintendo Switch</platform>
@@ -185,47 +184,27 @@
 			</platforms>
 			<cover source="minecraft_cover" alt="Minecraft logo" credit="Mojang Studios &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Assassin's Creed II" year="2009" reason="Another popular game used to learn about history" />
+				<game title="Kahoot!" year="2013" reason="Another popular tool for learning in class" />
 			</related>
 		</game>
 
-		<game id="ac2" sector="Education" purpose="Games for Education" developer="ubisoft-montreal">
-			<title>Assassin's Creed II</title>
-			<year>2009</year>
-			<summary>An action-adventure set in Renaissance Italy, cited as an entertainment game close to cultural-heritage games.</summary>
-			<description>The player explores recreated Florence and Venice and meets historical figures such as Leonardo da Vinci, Machiavelli and Pope Alexander VI. Bontchev's article on serious games and cultural heritage uses it as an example of an entertainment game that conveys the spirit of an epoch with great visual and cultural accuracy.</description>
-			<learningGoal>Experience the setting, architecture and people of 15th-century Italy.</learningGoal>
-			<targetAudience>Teenagers and adults; history and art enthusiasts.</targetAudience>
-			<playerMode>Single-player</playerMode>
-			<access>Paid</access>
-			<platforms>
-				<platform ref="playstation-3" />
-				<platform ref="xbox-360" />
-				<platform ref="windows" />
-				<platform ref="macos" />
-			</platforms>
-			<cover source="ac2_cover" alt="Assassin's Creed II box art" credit="Ubisoft &#183; via Wikipedia (non-free cover, used for identification)" />
-			<related>
-				<game title="Minecraft" year="2011" reason="Another popular game used to explore history and culture" />
-			</related>
-		</game>
-
-		<game id="pokemongo" sector="Healthcare" purpose="Games for Health" developer="niantic">
-			<title>Pok&#233;mon GO</title>
-			<year>2016</year>
-			<summary>A mobile game in which players walk around the real world to catch Pok&#233;mon.</summary>
-			<description>Pok&#233;mon GO uses the phone's GPS and camera, so playing means going outside and walking. Studies have linked it to more daily steps, which is why it is often mentioned as a game that encourages physical activity.</description>
-			<learningGoal>Encourage walking and being active outdoors.</learningGoal>
-			<targetAudience>Children, teenagers and adults.</targetAudience>
-			<playerMode>Single-player and multiplayer</playerMode>
+		<game id="kahoot" sector="Education" purpose="Games for Education" developer="kahoot">
+			<title>Kahoot!</title>
+			<year>2013</year>
+			<summary>A quiz game for classrooms: the teacher asks questions and students answer on their own devices in a race.</summary>
+			<description>Kahoot! is used by millions of teachers and students. A teacher creates or picks a quiz, students join with a code and compete for points, which makes revision and testing more fun.</description>
+			<learningGoal>Revise and test knowledge in any school subject through quick competitive quizzes.</learningGoal>
+			<targetAudience>Children and teenagers; teachers and students.</targetAudience>
+			<playerMode>Multiplayer</playerMode>
 			<access>Free</access>
 			<platforms>
+				<platform ref="web" />
 				<platform ref="android" />
 				<platform ref="ios" />
 			</platforms>
-			<cover source="pokemongo_cover" alt="Pok&#233;mon GO logo" credit="Niantic &#183; via Wikipedia (non-free logo or cover, used for identification)" />
+			<cover source="kahoot_cover" alt="Kahoot! logo" credit="Kahoot! &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Just Dance" year="2009" reason="Another game that gets players moving" />
+				<game title="Minecraft" year="2011" reason="Another popular game used in education" />
 			</related>
 		</game>
 
@@ -246,28 +225,82 @@
 			</platforms>
 			<cover source="justdance_cover" alt="Just Dance (Wii) box art" credit="Ubisoft &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
+				<game title="Ring Fit Adventure" year="2019" reason="Another game used for fitness" />
+			</related>
+		</game>
+
+		<game id="ringfit" sector="Healthcare" purpose="Games for Health" developer="nintendo">
+			<title>Ring Fit Adventure</title>
+			<year>2019</year>
+			<summary>A role-playing game in which players fight monsters by doing real exercises with a leg strap and a flexible ring.</summary>
+			<description>The game turns squats, planks and other exercises into attacks and tracks the time and calories of each workout. It was made as a fitness game for Nintendo Switch.</description>
+			<learningGoal>Exercise regularly and build strength and stamina in a playful way.</learningGoal>
+			<targetAudience>Teenagers and adults.</targetAudience>
+			<playerMode>Single-player</playerMode>
+			<access>Paid</access>
+			<platforms>
+				<platform ref="nintendo-switch" />
+			</platforms>
+			<cover source="ringfit_cover" alt="Ring Fit Adventure box art" credit="Nintendo &#183; via Wikipedia (non-free logo or cover, used for identification)" />
+			<related>
+				<game title="Just Dance" year="2009" reason="Another game used for fitness" />
 				<game title="Pok&#233;mon GO" year="2016" reason="Another game that gets players moving" />
 			</related>
 		</game>
 
-		<game id="cod4" sector="Defense" purpose="Advergames" developer="infinity-ward">
-			<title>Call of Duty 4: Modern Warfare</title>
-			<year>2007</year>
-			<summary>A hugely popular military shooter that presents modern soldiers and equipment in an appealing way.</summary>
-			<description>The campaign follows US Marines and British SAS operators through a modern conflict, and the online mode made the series one of the best-selling shooter franchises. Games like this are often seen as promoting military life and equipment, so the game is placed roughly in the defense advergames cell, next to recruitment games.</description>
-			<learningGoal>Get to know modern infantry roles, weapons and team tactics (entertainment-first, not a training tool).</learningGoal>
-			<targetAudience>Teenagers and adults who like shooters.</targetAudience>
+		<game id="pokemongo" sector="Healthcare" purpose="Games for Health" developer="niantic">
+			<title>Pok&#233;mon GO</title>
+			<year>2016</year>
+			<summary>A mobile game in which players walk around the real world to catch Pok&#233;mon.</summary>
+			<description>Pok&#233;mon GO uses the phone's GPS and camera, so playing means going outside and walking. Studies have linked it to more daily steps, which is why it is often mentioned as a game that encourages physical activity.</description>
+			<learningGoal>Encourage walking and being active outdoors.</learningGoal>
+			<targetAudience>Children, teenagers and adults.</targetAudience>
+			<playerMode>Single-player and multiplayer</playerMode>
+			<access>Free</access>
+			<platforms>
+				<platform ref="android" />
+				<platform ref="ios" />
+			</platforms>
+			<cover source="pokemongo_cover" alt="Pok&#233;mon GO logo" credit="Niantic &#183; via Wikipedia (non-free logo or cover, used for identification)" />
+			<related>
+				<game title="Ring Fit Adventure" year="2019" reason="Another game that gets players moving" />
+			</related>
+		</game>
+
+		<game id="americasarmy" sector="Defense" purpose="Advergames" developer="us-army">
+			<title>America's Army</title>
+			<year>2002</year>
+			<summary>A free online shooter made by the US Army to inform the public and attract recruits.</summary>
+			<description>Players complete virtual basic training and then join team-based online missions that stress teamwork and the Army values. It was created as a recruitment tool and is the classic example of a defense advergame.</description>
+			<learningGoal>Present army roles, procedures and values, and raise interest in a military career.</learningGoal>
+			<targetAudience>Teenagers and young adults who like team-based shooters.</targetAudience>
+			<playerMode>Multiplayer</playerMode>
+			<access>Free</access>
+			<platforms>
+				<platform ref="windows" />
+			</platforms>
+			<cover source="americasarmy_cover" alt="America's Army cover" credit="United States Army &#183; Wikimedia Commons &#183; Public domain" />
+			<related>
+				<game title="Arma 3" year="2013" reason="Another military game, used for training" />
+			</related>
+		</game>
+
+		<game id="arma3" sector="Defense" purpose="Games for Training" developer="bohemia">
+			<title>Arma 3</title>
+			<year>2013</year>
+			<summary>A realistic open-world military simulation; the same engine and content are used in a professional training product.</summary>
+			<description>Arma 3 puts the player in a large sandbox with infantry, vehicles and aircraft and a strong focus on realism. Its developer also offers a separate military version, Virtual Battlespace, which armed forces use for tactical training.</description>
+			<learningGoal>Practise small-unit tactics, coordination and decision-making in a realistic simulation.</learningGoal>
+			<targetAudience>Adults; military enthusiasts and trainees.</targetAudience>
 			<playerMode>Single-player and multiplayer</playerMode>
 			<access>Paid</access>
 			<platforms>
 				<platform ref="windows" />
-				<platform ref="macos" />
-				<platform ref="playstation-3" />
-				<platform ref="xbox-360" />
 			</platforms>
-			<cover source="cod4_cover" alt="Call of Duty 4: Modern Warfare box art" credit="Activision / Infinity Ward &#183; via Wikipedia (non-free cover, used for identification)" />
+			<cover source="arma3_cover" alt="Arma 3 logo" credit="Bohemia Interactive &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Microsoft Flight Simulator" year="2020" reason="Another game that simulates a real profession" />
+				<game title="America's Army" year="2002" reason="Another military game, used to promote the army" />
+				<game title="Microsoft Flight Simulator" year="2020" reason="Another realistic simulation used for training" />
 			</related>
 		</game>
 
@@ -286,48 +319,7 @@
 			</platforms>
 			<cover source="msfs_cover" alt="Microsoft Flight Simulator cover art" credit="Xbox Game Studios &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Call of Duty 4: Modern Warfare" year="2007" reason="Another game about a real profession" />
-			</related>
-		</game>
-
-		<game id="gta5" sector="Marketing &amp; Communications" purpose="Production" developer="rockstar">
-			<title>Grand Theft Auto V</title>
-			<year>2013</year>
-			<summary>One of the best-selling games ever; its built-in Rockstar Editor lets players record and edit their own films.</summary>
-			<description>GTA V is an open-world action game set in the fictional state of San Andreas. Its Rockstar Editor gives players camera tools, filters and music to cut gameplay into short films, and the game is a very popular base for machinima, which the Sawyer and Smith taxonomy places in the production cell.</description>
-			<learningGoal>Learn the basics of camera work, editing and storytelling by making short films inside the game.</learningGoal>
-			<targetAudience>Adults (the game is rated 18+); amateur filmmakers and video creators.</targetAudience>
-			<playerMode>Single-player and multiplayer</playerMode>
-			<access>Paid</access>
-			<platforms>
-				<platform ref="windows" />
-				<platform ref="playstation-3" />
-				<platform ref="playstation-4" />
-				<platform ref="xbox-360" />
-				<platform ref="xbox-one" />
-			</platforms>
-			<cover source="gta5_cover" alt="Grand Theft Auto V cover art" credit="Rockstar Games &#183; via Wikipedia (non-free cover, used for identification)" />
-			<related>
-				<game title="Clash of Clans" year="2012" reason="Another hugely popular game built around promotion and media" />
-			</related>
-		</game>
-
-		<game id="coc" sector="Marketing &amp; Communications" purpose="Advergames" developer="supercell">
-			<title>Clash of Clans</title>
-			<year>2012</year>
-			<summary>A popular mobile strategy game in which players build a village and battle other players' clans.</summary>
-			<description>Clash of Clans is known for its huge advertising campaigns, including a Super Bowl commercial with a famous actor, which turned the game itself into a well-known brand. It is placed roughly in the advergames cell because of how strongly it is promoted.</description>
-			<learningGoal>Learn resource management, planning and teamwork in a clan.</learningGoal>
-			<targetAudience>Teenagers and adults.</targetAudience>
-			<playerMode>Multiplayer</playerMode>
-			<access>Free</access>
-			<platforms>
-				<platform ref="ios" />
-				<platform ref="android" />
-			</platforms>
-			<cover source="coc_cover" alt="Clash of Clans logo" credit="Supercell &#183; via Wikipedia (non-free logo or cover, used for identification)" />
-			<related>
-				<game title="Grand Theft Auto V" year="2013" reason="Another hugely popular game built around promotion and media" />
+				<game title="Arma 3" year="2013" reason="Another realistic simulation used for training" />
 			</related>
 		</game>
 	</games>
