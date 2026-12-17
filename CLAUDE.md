@@ -34,16 +34,16 @@ A catalogue of serious video games based on XML with text and graphic content.
 ## Games (8)
 | Game | Sector x Purpose | Cell of the slide |
 |---|---|---|
-| Civilization IV | Education x Games for Education | Learning |
+| Minecraft | Education x Games for Education | Learning |
 | Assassin's Creed II | Education x Games for Education | Learning |
-| Brain Age | Healthcare x Games for Health | Cybertherapy / Exergaming |
-| Dance Dance Revolution | Healthcare x Games for Health | Cybertherapy / Exergaming |
+| Pokémon GO | Healthcare x Games for Health | Cybertherapy / Exergaming |
+| Just Dance | Healthcare x Games for Health | Cybertherapy / Exergaming |
 | Call of Duty 4: Modern Warfare | Defense x Advergames | Recruitment & Propaganda (rough fit) |
-| Arma 3 | Defense x Games for Training | Soldier/Support Training |
+| Microsoft Flight Simulator | Industry x Games for Training | Training (rough fit) |
 | Grand Theft Auto V | Marketing & Communications x Production | Machinima (Rockstar Editor) |
-| EVE Online | Healthcare x Games for Science and Research | Visualization & Epidemiology (Project Discovery, Human Protein Atlas) |
+| Clash of Clans | Marketing & Communications x Advergames | Brand advertising (rough fit) |
 
-The four most recent games (Call of Duty 4, Arma 3, GTA V, EVE Online) were picked because they are well-known and roughly match the two filters; they are not in the sources. Civilization IV, Brain Age and DDR appear in the Sawyer & Smith presentation (slides 32, 34, 38); Assassin's Creed II appears in Bontchev's article (section 3.1). 4 of 7 sectors and 6 of 7 purposes are used (there are no games for Government & NGO, Corporate, Industry and Games as Work).
+All 8 games are well-known titles chosen to roughly match the sector and purpose filters; the fit is loose for some of them and they are not taken from the sources, except that Assassin's Creed II is mentioned in Bontchev's article (section 3.1). 5 of 7 sectors and 5 of 7 purposes are used.
 
 ## How the XSLT works
 - Parameters: `loadDocument`, `showAll`, `showId`, `sortOn`, `sortOrder`, `filterSector`, `filterPurpose`. Two views: a list of cards and the details of one game. The 49 cells stay in the XML and are used for the "Taxonomy cell" text in the details.
@@ -74,7 +74,7 @@ Chromium-based browsers do not load the XSL over `file://`, so a development ser
 - The data about the games is a short description based on public information. Check it against official sources (especially years and platforms) before relying on it.
 - **Images: web addresses only, nothing is stored locally** (there is no `images/` folder). Every `<!ENTITY name SYSTEM "https://..." NDATA jpeg|png>` in the `DOCTYPE` points to Wikimedia Commons or Wikipedia. An internet connection is needed; without it `onerror` hides the broken image and the rest keeps working.
 - Every `cover` has `alt` and `credit` (author, source, licence), which is shown under the image on the details page and as the `title` on the card.
-- Notes about specific images: Civilization IV, Assassin's Creed II, Brain Age, Call of Duty 4 and GTA V are non-free box art from Wikipedia (used to identify the game); Arma 3 and EVE Online use their logos (a PNG thumbnail of the SVG for EVE); Dance Dance Revolution is CC0 (a photo of an arcade cabinet, not box art).
+- Notes about specific images: all covers and logos are non-free images from Wikipedia, used only to identify the game. For logos of SVG files (Pokémon GO) a PNG thumbnail is used.
 - New image: `<!ENTITY name SYSTEM "url" NDATA jpeg>` + `<cover source="name" alt="..." credit="..."/>` (the same applies to `gallery/image`).
 - Not verified in Firefox or Safari. Firefox has no `unparsed-entity-uri` in some modes, which is why `imageUrlsMap` is used.
 - Browsers are phasing out XSLT support. Chromium-based browsers already show a warning banner.

@@ -5,14 +5,14 @@
 	<!NOTATION png  SYSTEM "image/png">
 
 	<!-- Covers: images are loaded from the web (Wikimedia Commons / Wikipedia); no image files are stored locally. -->
-	<!ENTITY civ4_cover         SYSTEM "https://upload.wikimedia.org/wikipedia/en/7/7e/CivIVboxshot.jpg" NDATA jpeg>
-	<!ENTITY ac2_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/7/77/Assassins_Creed_2_Box_Art.JPG" NDATA jpeg>
-	<!ENTITY brainage_cover     SYSTEM "https://upload.wikimedia.org/wikipedia/en/e/ef/NDS_BrainTrainingForAdults.jpg" NDATA jpeg>
-	<!ENTITY ddr_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/commons/8/8d/DDR_20th_anniversary_model_arcade_cabinet_%280%29.jpg" NDATA jpeg>
-	<!ENTITY cod4_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/5f/Call_of_Duty_4_Modern_Warfare.jpg" NDATA jpeg>
-	<!ENTITY arma3_cover         SYSTEM "https://upload.wikimedia.org/wikipedia/commons/f/fa/ArmA_3_Logo_%28Black%29.png" NDATA png>
-	<!ENTITY gta5_cover          SYSTEM "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" NDATA png>
-	<!ENTITY eve_cover           SYSTEM "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/EVE_online_logo.svg/960px-EVE_online_logo.svg.png" NDATA png>
+	<!ENTITY ac2_cover        SYSTEM "https://upload.wikimedia.org/wikipedia/en/7/77/Assassins_Creed_2_Box_Art.JPG" NDATA jpeg>
+	<!ENTITY cod4_cover       SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/5f/Call_of_Duty_4_Modern_Warfare.jpg" NDATA jpeg>
+	<!ENTITY gta5_cover       SYSTEM "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" NDATA png>
+	<!ENTITY minecraft_cover  SYSTEM "https://upload.wikimedia.org/wikipedia/commons/8/84/Minecraft_Logo_%28higher_quality%29.png" NDATA png>
+	<!ENTITY pokemongo_cover  SYSTEM "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Pokemon_Go.svg/960px-Pokemon_Go.svg.png" NDATA png>
+	<!ENTITY justdance_cover  SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/50/Just_Dance_%28Wii%29_boxart.jpg" NDATA jpeg>
+	<!ENTITY msfs_cover       SYSTEM "https://upload.wikimedia.org/wikipedia/en/8/84/Microsoft_Flight_Simulator_2020_cover_art.png" NDATA png>
+	<!ENTITY coc_cover        SYSTEM "https://upload.wikimedia.org/wikipedia/en/5/59/Clash_of_Clans_Logo.png" NDATA png>
 ]>
 <catalogue xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="serious_games.xsd">
 
@@ -116,70 +116,76 @@
 	</taxonomy>
 
 	<developers>
-		<developer id="firaxis" kind="Commercial">
-			<name>Firaxis Games</name>
-			<country>United States</country>
-		</developer>
 		<developer id="ubisoft-montreal" kind="Commercial">
 			<name>Ubisoft Montreal</name>
 			<country>Canada</country>
 		</developer>
-		<developer id="nintendo" kind="Commercial">
-			<name>Nintendo</name>
-			<country>Japan</country>
-		</developer>
-		<developer id="konami" kind="Commercial">
-			<name>Konami</name>
-			<country>Japan</country>
+		<developer id="ubisoft-paris" kind="Commercial">
+			<name>Ubisoft Paris</name>
+			<country>France</country>
 		</developer>
 		<developer id="infinity-ward" kind="Commercial">
 			<name>Infinity Ward</name>
 			<country>United States</country>
 		</developer>
-		<developer id="bohemia" kind="Commercial">
-			<name>Bohemia Interactive</name>
-			<country>Czech Republic</country>
-		</developer>
 		<developer id="rockstar" kind="Commercial">
 			<name>Rockstar North</name>
 			<country>United Kingdom</country>
 		</developer>
-		<developer id="ccp" kind="Commercial">
-			<name>CCP Games</name>
-			<country>Iceland</country>
+		<developer id="mojang" kind="Commercial">
+			<name>Mojang Studios</name>
+			<country>Sweden</country>
+		</developer>
+		<developer id="niantic" kind="Commercial">
+			<name>Niantic</name>
+			<country>United States</country>
+		</developer>
+		<developer id="asobo" kind="Commercial">
+			<name>Asobo Studio</name>
+			<country>France</country>
+		</developer>
+		<developer id="supercell" kind="Commercial">
+			<name>Supercell</name>
+			<country>Finland</country>
 		</developer>
 	</developers>
 
 	<platforms>
 		<platform id="windows">Windows</platform>
 		<platform id="macos">macOS</platform>
-		<platform id="arcade">Arcade</platform>
-		<platform id="nintendo-ds">Nintendo DS</platform>
-		<platform id="playstation-2">PlayStation 2</platform>
 		<platform id="playstation-3">PlayStation 3</platform>
 		<platform id="playstation-4">PlayStation 4</platform>
 		<platform id="xbox-360">Xbox 360</platform>
 		<platform id="xbox-one">Xbox One</platform>
+		<platform id="xbox-series">Xbox Series X|S</platform>
+		<platform id="nintendo-switch">Nintendo Switch</platform>
+		<platform id="wii">Wii</platform>
+		<platform id="android">Android</platform>
+		<platform id="ios">iOS</platform>
 	</platforms>
 
 	<games>
-		<game id="civ4" sector="Education" purpose="Games for Education" developer="firaxis">
-			<title>Civilization IV</title>
-			<year>2005</year>
-			<summary>A turn-based strategy game in which you lead a civilisation from the ancient age to the modern day.</summary>
-			<description>Players found cities, research technologies, trade and wage diplomacy across thousands of years of history. The Sawyer and Smith taxonomy lists Civilization IV among commercial entertainment games repurposed for education, because it can be used in class to discuss history, geography, economics and politics.</description>
-			<learningGoal>Understand how geography, resources, technology and diplomacy shape the development of societies.</learningGoal>
-			<targetAudience>Teenagers and adults; history and social-studies students.</targetAudience>
+		<game id="minecraft" sector="Education" purpose="Games for Education" developer="mojang">
+			<title>Minecraft</title>
+			<year>2011</year>
+			<summary>A sandbox game where players build and explore a world made of blocks; it has a special edition for schools.</summary>
+			<description>Minecraft is one of the best-selling games of all time. Teachers use it, and its Education Edition, to teach maths, history, coding and teamwork by building things together.</description>
+			<learningGoal>Learn creativity, planning, problem solving and basic coding by building in a shared world.</learningGoal>
+			<targetAudience>Children, teenagers and adults; students and teachers.</targetAudience>
 			<playerMode>Single-player and multiplayer</playerMode>
 			<access>Paid</access>
 			<platforms>
 				<platform ref="windows" />
 				<platform ref="macos" />
+				<platform ref="playstation-4" />
+				<platform ref="xbox-one" />
+				<platform ref="nintendo-switch" />
+				<platform ref="android" />
+				<platform ref="ios" />
 			</platforms>
-			<cover source="civ4_cover" alt="Civilization IV box art" credit="Firaxis Games / 2K &#183; via Wikipedia (non-free cover, used for identification)" />
+			<cover source="minecraft_cover" alt="Minecraft logo" credit="Mojang Studios &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Assassin's Creed II" year="2009" reason="Another commercial game used to explore history" />
-				<game title="Grand Theft Auto V" year="2013" reason="Another commercial game repurposed for a new use" />
+				<game title="Assassin's Creed II" year="2009" reason="Another popular game used to learn about history" />
 			</related>
 		</game>
 
@@ -200,45 +206,47 @@
 			</platforms>
 			<cover source="ac2_cover" alt="Assassin's Creed II box art" credit="Ubisoft &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
-				<game title="Civilization IV" year="2005" reason="Another commercial game used to explore history" />
+				<game title="Minecraft" year="2011" reason="Another popular game used to explore history and culture" />
 			</related>
 		</game>
 
-		<game id="brainage" sector="Healthcare" purpose="Games for Health" developer="nintendo">
-			<title>Brain Age</title>
-			<year>2005</year>
-			<summary>A Nintendo DS puzzle game with short daily mental exercises, inspired by a neuroscientist's work.</summary>
-			<description>Based on the research of Dr Ryuta Kawashima, the game offers quick calculation, reading and memory tasks and tracks a "brain age" over time. It is listed among the health games of the Sawyer and Smith taxonomy. Its real effect on cognition is debated.</description>
-			<learningGoal>Practise mental agility through daily short exercises.</learningGoal>
-			<targetAudience>Adults of all ages.</targetAudience>
-			<playerMode>Single-player</playerMode>
-			<access>Paid</access>
+		<game id="pokemongo" sector="Healthcare" purpose="Games for Health" developer="niantic">
+			<title>Pok&#233;mon GO</title>
+			<year>2016</year>
+			<summary>A mobile game in which players walk around the real world to catch Pok&#233;mon.</summary>
+			<description>Pok&#233;mon GO uses the phone's GPS and camera, so playing means going outside and walking. Studies have linked it to more daily steps, which is why it is often mentioned as a game that encourages physical activity.</description>
+			<learningGoal>Encourage walking and being active outdoors.</learningGoal>
+			<targetAudience>Children, teenagers and adults.</targetAudience>
+			<playerMode>Single-player and multiplayer</playerMode>
+			<access>Free</access>
 			<platforms>
-				<platform ref="nintendo-ds" />
+				<platform ref="android" />
+				<platform ref="ios" />
 			</platforms>
-			<cover source="brainage_cover" alt="Brain Age box art" credit="Nintendo &#183; via Wikipedia (non-free cover, used for identification)" />
+			<cover source="pokemongo_cover" alt="Pok&#233;mon GO logo" credit="Niantic &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Dance Dance Revolution" year="1998" reason="Another game used for health" />
-				<game title="EVE Online" year="2003" reason="Another game with a science or health side" />
+				<game title="Just Dance" year="2009" reason="Another game that gets players moving" />
 			</related>
 		</game>
 
-		<game id="ddr" sector="Healthcare" purpose="Games for Health" developer="konami">
-			<title>Dance Dance Revolution</title>
-			<year>1998</year>
-			<summary>Players step on arrows on a dance platform in time with the music, which makes it an exercise game.</summary>
-			<description>Introduced in Japan in 1998, it popularised video games as a medium for fitness. Home versions can estimate the calories burned, and it has been used in school fitness programmes, for example in West Virginia.</description>
-			<learningGoal>Encourage regular physical activity and improve stamina and coordination.</learningGoal>
+		<game id="justdance" sector="Healthcare" purpose="Games for Health" developer="ubisoft-paris">
+			<title>Just Dance</title>
+			<year>2009</year>
+			<summary>A party dance game in which players copy the dancer on screen to the rhythm of popular songs.</summary>
+			<description>Players follow dance moves with a controller or a phone and get a score for how well they match. It is a very popular fitness-style game and is used in some schools and care homes as light exercise.</description>
+			<learningGoal>Get regular exercise and improve coordination and rhythm while having fun.</learningGoal>
 			<targetAudience>Children, teenagers and adults.</targetAudience>
 			<playerMode>Single-player and multiplayer</playerMode>
 			<access>Paid</access>
 			<platforms>
-				<platform ref="arcade" />
-				<platform ref="playstation-2" />
+				<platform ref="wii" />
+				<platform ref="playstation-4" />
+				<platform ref="xbox-one" />
+				<platform ref="nintendo-switch" />
 			</platforms>
-			<cover source="ddr_cover" alt="Dance Dance Revolution 20th anniversary arcade cabinet" credit="Luigi.a.cruz &#183; Wikimedia Commons &#183; CC0" />
+			<cover source="justdance_cover" alt="Just Dance (Wii) box art" credit="Ubisoft &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Brain Age" year="2005" reason="Another game used for health" />
+				<game title="Pok&#233;mon GO" year="2016" reason="Another game that gets players moving" />
 			</related>
 		</game>
 
@@ -259,25 +267,26 @@
 			</platforms>
 			<cover source="cod4_cover" alt="Call of Duty 4: Modern Warfare box art" credit="Activision / Infinity Ward &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
-				<game title="Arma 3" year="2013" reason="Another military game, closer to real training" />
+				<game title="Microsoft Flight Simulator" year="2020" reason="Another game that simulates a real profession" />
 			</related>
 		</game>
 
-		<game id="arma3" sector="Defense" purpose="Games for Training" developer="bohemia">
-			<title>Arma 3</title>
-			<year>2013</year>
-			<summary>A realistic open-world military simulation; the same engine and content are used in a professional training product.</summary>
-			<description>Arma 3 puts the player in a large sandbox with infantry, vehicles and aircraft and a strong focus on realism. Its developer also offers a separate military version, Virtual Battlespace, which armed forces use for tactical training, so the game fits the defense training cell well.</description>
-			<learningGoal>Practise small-unit tactics, coordination and decision-making in a realistic simulation.</learningGoal>
-			<targetAudience>Adults; military enthusiasts and trainees.</targetAudience>
+		<game id="msfs" sector="Industry" purpose="Games for Training" developer="asobo">
+			<title>Microsoft Flight Simulator</title>
+			<year>2020</year>
+			<summary>A very realistic flight simulator that covers the whole Earth with real maps and live weather.</summary>
+			<description>Players fly many kinds of aircraft with realistic controls, real airports and real weather. Flight simulators of this family are widely used by hobby pilots and, in more advanced versions, in pilot training.</description>
+			<learningGoal>Practise flying procedures, navigation and handling of different aircraft.</learningGoal>
+			<targetAudience>Teenagers and adults; aviation fans and student pilots.</targetAudience>
 			<playerMode>Single-player and multiplayer</playerMode>
 			<access>Paid</access>
 			<platforms>
 				<platform ref="windows" />
+				<platform ref="xbox-series" />
 			</platforms>
-			<cover source="arma3_cover" alt="Arma 3 logo" credit="Bohemia Interactive &#183; Wikimedia Commons &#183; logo, used for identification" />
+			<cover source="msfs_cover" alt="Microsoft Flight Simulator cover art" credit="Xbox Game Studios &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Call of Duty 4: Modern Warfare" year="2007" reason="Another military game, made for entertainment" />
+				<game title="Call of Duty 4: Modern Warfare" year="2007" reason="Another game about a real profession" />
 			</related>
 		</game>
 
@@ -299,26 +308,26 @@
 			</platforms>
 			<cover source="gta5_cover" alt="Grand Theft Auto V cover art" credit="Rockstar Games &#183; via Wikipedia (non-free cover, used for identification)" />
 			<related>
-				<game title="Civilization IV" year="2005" reason="Another commercial game repurposed for a new use" />
+				<game title="Clash of Clans" year="2012" reason="Another hugely popular game built around promotion and media" />
 			</related>
 		</game>
 
-		<game id="eve" sector="Healthcare" purpose="Games for Science and Research" developer="ccp">
-			<title>EVE Online</title>
-			<year>2003</year>
-			<summary>A massively multiplayer space game that also ran a citizen-science project inside the game.</summary>
-			<description>EVE Online is known for its huge player-driven economy. In 2016 its Project Discovery mini-game asked players to classify real microscope images of cells for the Human Protein Atlas, so ordinary players helped biomedical research while playing.</description>
-			<learningGoal>Take part in crowdsourced science by classifying protein images from real research.</learningGoal>
+		<game id="coc" sector="Marketing &amp; Communications" purpose="Advergames" developer="supercell">
+			<title>Clash of Clans</title>
+			<year>2012</year>
+			<summary>A popular mobile strategy game in which players build a village and battle other players' clans.</summary>
+			<description>Clash of Clans is known for its huge advertising campaigns, including a Super Bowl commercial with a famous actor, which turned the game itself into a well-known brand. It is placed roughly in the advergames cell because of how strongly it is promoted.</description>
+			<learningGoal>Learn resource management, planning and teamwork in a clan.</learningGoal>
 			<targetAudience>Teenagers and adults.</targetAudience>
 			<playerMode>Multiplayer</playerMode>
 			<access>Free</access>
 			<platforms>
-				<platform ref="windows" />
-				<platform ref="macos" />
+				<platform ref="ios" />
+				<platform ref="android" />
 			</platforms>
-			<cover source="eve_cover" alt="EVE Online logo" credit="CCP Games &#183; Wikimedia Commons &#183; logo, used for identification" />
+			<cover source="coc_cover" alt="Clash of Clans logo" credit="Supercell &#183; via Wikipedia (non-free logo or cover, used for identification)" />
 			<related>
-				<game title="Brain Age" year="2005" reason="Another game with a health or science side" />
+				<game title="Grand Theft Auto V" year="2013" reason="Another hugely popular game built around promotion and media" />
 			</related>
 		</game>
 	</games>
